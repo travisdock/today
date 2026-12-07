@@ -7,4 +7,8 @@ class User < ApplicationRecord
   has_many :events, dependent: :destroy
 
   normalizes :email_address, with: ->(e) { e.strip.downcase }
+
+  # Voice commands are disabled app-wide for now, regardless of the per-user columns.
+  def voice_agent_enabled? = false
+  def streaming_voice_enabled? = false
 end
