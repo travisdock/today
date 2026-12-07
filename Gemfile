@@ -37,7 +37,7 @@ gem "bootsnap", require: false
 gem "image_processing"
 gem "tailwindcss-rails"
 
-gem "ruby_llm", "~> 1.12" # 2.0 renamed the Tool DSL (params -> parameters) and removed Chat#with_tool
+gem "ruby_llm", "~> 2.2" # 2.0 renamed the Tool DSL (params -> parameters) and removed Chat#with_tool
 
 # MCP (Model Context Protocol) server for ChatGPT integration
 gem "mcp-rb", require: "mcp"
